@@ -57,6 +57,6 @@ Without the extension, the same connector can be added by hand to `~/.gemini/set
 - Privacy policy: https://www.autolay.com/en/privacy-policy
 - Terms: https://www.autolay.com/en/terms
 
-The calculation runs on the servers of Autolay GmbH. The room dimensions and the chosen product are sent there; the privacy policy says what is kept and for how long.
+The calculation runs on the Autolay servers. The room dimensions and the chosen product are sent there; the privacy policy says what is kept and for how long.
 
-Copyright (c) 2026 Autolay GmbH.
+Copyright (c) 2026 Autolay.
