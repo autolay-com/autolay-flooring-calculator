@@ -1,0 +1,10 @@
+{
+  "name": "autolay-flooring-calculator",
+  "version": "1.0.0",
+  "description": "Flooring calculator: lays laminate, parquet, vinyl or tile in a room and returns the layout, waste in percent, cut pieces and packs to buy.",
+  "mcpServers": {
+    "autolay": {
+      "httpUrl": "https://www.autolay.com/mcp"
+    }
+  }
+}
