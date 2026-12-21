@@ -1,7 +1,7 @@
 {
   "name": "autolay-flooring-calculator",
-  "version": "1.0.0",
-  "description": "Flooring calculator: lays laminate, parquet, vinyl or tile in a room and returns the layout, waste in percent, cut pieces and packs to buy.",
+  "version": "1.1.0",
+  "description": "Flooring calculator and floor layout planner: lays laminate, parquet, vinyl, carpet or tiles with real product sizes. Area, waste, packs to buy, cut list as CSV and PDF, cost ranges, underlay, skirting, grout and adhesive. Up to 12 rooms, patterns compared. No account, no key.",
   "mcpServers": {
     "autolay": {
       "httpUrl": "https://www.autolay.com/mcp"
